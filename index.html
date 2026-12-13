@@ -100,6 +100,10 @@ function showDiag(t){var d=document.getElementById("diag");if(d){d.hidden=false;
 window.onerror=function(m,s,l){showDiag("Problem: "+m+" (line "+l+")");};
 window.addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&t.src)showDiag("Could not load: "+t.src.split("/").pop());},true);
 </script>
+<script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
 <header>
   <div class="logo" id="logo">LaptopHub</div>
   <div class="hbtns">
